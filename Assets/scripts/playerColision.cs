@@ -17,7 +17,7 @@ public class playerColision : MonoBehaviour
     [SerializeField] private AudioClip doorOpenSound;
     [SerializeField] private AudioClip doorShutSound;
 
-    private new AudioSource audio; // Will hold the AudioSource component
+    private AudioSource audio; // Will hold the AudioSource component
     private bool doorIsOpen; // To determine current state of door
 
     void Start()
